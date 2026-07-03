@@ -1,0 +1,54 @@
+.r360-admin-layout {
+    display: grid;
+    grid-template-columns: minmax(320px, 0.85fr) minmax(420px, 1.15fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.r360-admin-panel {
+    padding: 18px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+}
+
+.r360-admin-panel h2 {
+    margin-top: 0;
+}
+
+.r360-current-file {
+    margin-top: 8px;
+}
+
+.r360-scene-table code {
+    display: inline-block;
+    padding: 3px 5px;
+}
+
+.r360-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.r360-status.is-active {
+    color: #0a4d3c;
+    background: #dff6ed;
+}
+
+.r360-status.is-inactive {
+    color: #64460c;
+    background: #fff2cc;
+}
+
+.r360-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+@media (max-width: 1100px) {
+    .r360-admin-layout {
+        grid-template-columns: 1fr;
+    }
+}

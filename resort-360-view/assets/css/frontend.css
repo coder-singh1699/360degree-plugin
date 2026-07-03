@@ -1,0 +1,155 @@
+.r360-viewer {
+    --r360-accent: #0f766e;
+    --r360-border: #d8dee4;
+    --r360-text: #1f2933;
+    --r360-muted: #64748b;
+    width: 100%;
+    color: var(--r360-text);
+    font-family: inherit;
+}
+
+.r360-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 12px;
+}
+
+.r360-area-button,
+.r360-thumbnail {
+    appearance: none;
+    border: 1px solid var(--r360-border);
+    background: #fff;
+    color: var(--r360-text);
+    cursor: pointer;
+    font: inherit;
+}
+
+.r360-area-button {
+    min-height: 38px;
+    padding: 8px 13px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.r360-area-button:hover,
+.r360-area-button:focus-visible,
+.r360-thumbnail:hover,
+.r360-thumbnail:focus-visible {
+    border-color: var(--r360-accent);
+    outline: none;
+}
+
+.r360-area-button.is-active,
+.r360-thumbnail.is-active {
+    border-color: var(--r360-accent);
+    box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.18);
+}
+
+.r360-stage {
+    position: relative;
+    width: 100%;
+    height: var(--r360-height, 520px);
+    min-height: 280px;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #101820;
+}
+
+.r360-panorama {
+    width: 100%;
+    height: 100%;
+}
+
+.r360-loading {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.52);
+}
+
+.r360-loading[hidden] {
+    display: none;
+}
+
+.r360-meta {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+    margin: 12px 0;
+}
+
+.r360-meta h3 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+    line-height: 1.3;
+}
+
+.r360-meta p {
+    margin: 0;
+    color: var(--r360-muted);
+}
+
+.r360-hint {
+    flex: 0 0 auto;
+    color: var(--r360-muted);
+    font-size: 0.9rem;
+}
+
+.r360-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.r360-thumbnail {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    align-items: center;
+    gap: 9px;
+    min-height: 64px;
+    padding: 6px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.r360-thumb-image {
+    display: block;
+    width: 52px;
+    height: 52px;
+    border-radius: 4px;
+    background-color: #e5e7eb;
+    background-position: center;
+    background-size: cover;
+}
+
+.r360-thumb-title {
+    display: block;
+    overflow-wrap: anywhere;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.r360-empty {
+    padding: 16px;
+    border: 1px solid #d8dee4;
+    border-radius: 6px;
+    color: #64748b;
+}
+
+@media (max-width: 640px) {
+    .r360-stage {
+        height: min(var(--r360-height, 520px), 420px);
+    }
+
+    .r360-meta {
+        display: block;
+    }
+
+    .r360-hint {
+        margin-top: 6px;
+    }
+}
